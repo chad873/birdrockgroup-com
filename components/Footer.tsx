@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-8">
         <div>
           <p className="text-white font-semibold text-lg mb-2">Bird Rock Industrial Development</p>
-          <p className="text-sm">Ground-up industrial flex development in the fastest-growing markets in Texas.</p>
+          <p className="text-sm">Ground-up industrial flex development in Houston and Corpus Christi, Texas.</p>
         </div>
         <div className="flex flex-col gap-1 text-sm">
           <p className="text-white font-medium mb-1">Navigation</p>

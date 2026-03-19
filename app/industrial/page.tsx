@@ -50,7 +50,7 @@ export default function IndustrialPage() {
         <p className="text-sm uppercase tracking-widest text-gray-400 mb-3">Projects</p>
         <h1 className="text-4xl font-bold text-gray-900 mb-4">Industrial Portfolio</h1>
         <p className="text-gray-500 max-w-2xl text-lg leading-relaxed">
-          Bird Rock Industrial Development focuses on ground-up industrial flex construction and strategic value-add acquisitions across the fastest-growing submarkets in Texas.
+          Bird Rock Industrial Development focuses on ground-up industrial flex construction and strategic value-add acquisitions in Houston and Corpus Christi — two of the fastest-growing industrial markets in Texas.
         </p>
       </div>
 

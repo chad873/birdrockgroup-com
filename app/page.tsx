@@ -32,7 +32,7 @@ export default function Home() {
             Industrial flex built for Texas.
           </h1>
           <p className="text-xl text-gray-300 max-w-2xl mb-10">
-            We develop and acquire industrial flex assets in the fastest-growing markets in Texas — with a focus on quality construction, strong tenants, and long-term value.
+            We develop and acquire industrial flex assets in the fastest-growing Texas markets — with active projects in Houston and Corpus Christi, and a focus on quality construction, strong tenants, and long-term value.
           </p>
           <div className="flex flex-wrap gap-4">
             <Link href="/industrial" className="bg-white text-gray-900 px-6 py-3 text-sm font-medium hover:bg-gray-100 transition-colors">
