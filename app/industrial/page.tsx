@@ -6,7 +6,7 @@ const currentProjects = [
     location: "The Woodlands, TX",
     details: "31,150 SF · 3 Buildings · 16 Units",
     type: "Ground-up industrial flex",
-    status: "Under Construction — Q2 2026 delivery",
+    status: "Under Construction, Q2 2026 delivery",
     desc: "Placeholder project description. Lumen will write the actual copy here.",
     img: "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80",
   },
@@ -35,7 +35,7 @@ const completedProjects = [
     name: "Del Mar Parking Garage Solar Canopy",
     location: "Del Mar, CA",
     details: "Solar canopy structure",
-    type: "Industrial — Structural Steel",
+    type: "Industrial, Structural Steel",
     desc: "Structural steel services for the design and installation of a solar canopy structure on top of an existing parking garage.",
     img: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80",
   },
@@ -43,7 +43,7 @@ const completedProjects = [
     name: "Mission Valley Parking Garage Solar Canopy",
     location: "Mission Valley, CA",
     details: "Solar canopy structure",
-    type: "Industrial — Structural Steel",
+    type: "Industrial, Structural Steel",
     desc: "Structural steel services for the design and installation of a solar canopy structure on top of an existing parking structure.",
     img: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80",
   },
@@ -51,7 +51,7 @@ const completedProjects = [
     name: "Calexico Border Wall Construction",
     location: "Calexico, CA",
     details: "2.5 miles of wall construction",
-    type: "Industrial — Crane & Rigging",
+    type: "Industrial, Crane & Rigging",
     desc: "Crane and rigging services awarded for 2.5 miles of border wall construction along the U.S.-Mexico border.",
     img: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&q=80",
   },
@@ -67,7 +67,7 @@ export default function IndustrialPage() {
           <p className="text-xs uppercase tracking-widest text-gray-400 mb-3">Industrial Portfolio</p>
           <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4" style={{ color: "white" }}>Texas Industrial Projects</h1>
           <p className="text-gray-300 max-w-2xl text-lg leading-relaxed">
-            Bird Rock Industrial Development focuses on ground-up industrial flex construction and strategic value-add acquisitions in Houston and Corpus Christi — two of the fastest-growing industrial markets in Texas.
+            Bird Rock Industrial Development focuses on ground-up industrial flex construction and strategic value-add acquisitions in Houston and Corpus Christi, two of the fastest-growing industrial markets in Texas.
           </p>
         </div>
       </div>

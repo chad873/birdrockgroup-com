@@ -14,10 +14,10 @@ export default function AboutPage() {
           Chad Hart is the founder of Bird Rock Industrial Development, focused on ground-up industrial flex construction and value-add acquisitions across Texas.
         </p>
         <p>
-          Placeholder paragraph — Lumen will write the real bio here.
+          Placeholder paragraph, Lumen will write the real bio here.
         </p>
         <p>
-          Placeholder paragraph — more background, philosophy, approach, whatever Chad wants here.
+          Placeholder paragraph, more background, philosophy, approach, whatever Chad wants here.
         </p>
       </div>
 
