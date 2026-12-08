@@ -1,2 +1,2 @@
 import Link from "next/link";
-export default function Nav(){return <header className="site-header"><Link className="brand" href="/">BIRD ROCK GROUP</Link><nav aria-label="Main navigation"><Link href="/">Home</Link><Link href="/about">About</Link><Link href="/contact">Contact</Link></nav></header>}
+export default function Nav(){return <header className="site-header"><Link className="brand" href="/"><img src="/logo-black.png" alt="Bird Rock Group" className="header-logo"/></Link><nav aria-label="Main navigation"><Link href="/">Home</Link><Link href="/about">About</Link><Link href="/contact">Contact</Link></nav></header>}
