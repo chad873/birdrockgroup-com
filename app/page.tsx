@@ -1,6 +1,6 @@
 import Link from "next/link";
 export default function Home(){return <>
-<div className="photo-slot hero-slot" style={{backgroundImage:"url(/hero.webp)",backgroundSize:"cover",backgroundPosition:"center"}} role="img" aria-label="Aerial view of industrial development"></div>
+<div className="photo-slot hero-slot" style={{backgroundImage:"url(/hero.webp)",backgroundSize:"cover",backgroundPosition:"center 15%"}} role="img" aria-label="Aerial view of industrial development"></div>
 <section className="section wrap center"><div className="intro"><h1>Industrial Real Estate Investment &amp; Development</h1><p>Bird Rock Group is a privately held real estate investment and development company specializing in industrial development, value-add acquisitions and strategic land investments.</p></div></section>
 <section className="muted section"><div className="wrap"><h2 className="center">What We Do</h2><div className="strategies"><article><h3>Development</h3><p className="metric">30,000–80,000 SF</p><p>Ground-up single-tenant and multi-tenant industrial developments, including build-to-suit opportunities.</p></article><article><h3>Acquisitions</h3><p className="metric">Value-Add Industrial</p><p>Acquisition, improvement and repositioning of existing industrial properties.</p></article><article><h3>Land Investments</h3><p className="metric">2–100 Acres</p><p>Strategic land acquisitions, entitlement and infrastructure development.</p></article></div></div></section>
 <div className="photo-slot exterior-photo" role="img" aria-label="Industrial building exterior"></div>
